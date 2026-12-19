@@ -11,13 +11,13 @@ python audit.py                  # what your subagents load before doing anythin
 ```
 
 ```
-In scope from C:\Proyectos\Buscar Trabajo
+In scope from C:\Proyectos\my-project
 
                   chars  ~tokens  file
 ------------------------------------------------------------------------------
 global            6,417    2,566  ~/.claude/CLAUDE.md
 ancestor          4,122    1,648  C:\Proyectos\CLAUDE.md
-project           6,205    2,482  C:\Proyectos\Buscar Trabajo\CLAUDE.md
+project           6,205    2,482  C:\Proyectos\my-project\CLAUDE.md
 memory            1,900      760  ~/.claude/projects/.../memory/MEMORY.md
 ------------------------------------------------------------------------------
 TOTAL            18,644    7,457  in 4 file(s), 2.5 chars/token (es)
@@ -102,3 +102,7 @@ procedure your subagents cannot act on**. Open an issue with that ratio.
   billing is not established, and prompt caching would make the two differ.
 - The characters-per-token divisor is a lens, not a fact. Measured at 2.3–2.7 on Spanish
   markdown; English prose runs closer to 4.
+
+## License
+
+MIT. See [LICENSE](LICENSE).

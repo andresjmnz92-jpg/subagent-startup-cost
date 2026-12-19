@@ -24,7 +24,7 @@ subagente* — **esa es la fuente**, este repo es su versión pública y en ingl
 
 ## Estado
 
-- `audit.py` — probado contra `C:\Proyectos\Buscar Trabajo` (4 archivos, 18.644 car) y contra
+- `audit.py` — probado contra un proyecto propio (4 archivos, 18.644 car) y contra
   `C:\Windows` (solo el global). Encuentra global, `rules/`, ancestros, proyecto y `MEMORY.md`.
 - `PROTOCOL.md` — los cuatro pasos y los tres callejones cerrados.
 - `README.md` — la historia, los números y las salvedades.
